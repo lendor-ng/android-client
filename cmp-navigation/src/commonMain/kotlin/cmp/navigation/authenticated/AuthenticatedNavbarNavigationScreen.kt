@@ -102,7 +102,7 @@ import org.mifos.core.designsystem.component.MifosTopAppBar
 import org.mifos.navigation.generated.resources.Res
 import org.mifos.navigation.generated.resources.cmp_navigation_mifos
 import org.mifos.navigation.generated.resources.cmp_navigation_no_internet
-import org.mifos.navigation.generated.resources.drawer_profile_header
+import org.mifos.navigation.generated.resources.lendor_header
 import org.mifos.navigation.generated.resources.ic_dp_placeholder
 
 @Composable
@@ -224,25 +224,25 @@ internal fun AuthenticatedNavbarNavigationScreenContent(
                         Image(
                             modifier = Modifier.fillMaxSize(),
                             contentScale = ContentScale.Crop,
-                            painter = painterResource(Res.drawable.drawer_profile_header),
+                            painter = painterResource(Res.drawable.lendor_header),
                             contentDescription = "Profile header",
                         )
-                        Column(modifier = Modifier.padding(32.dp)) {
-                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                Image(
-                                    modifier = Modifier
-                                        .size(64.dp)
-                                        .clip(CircleShape),
-                                    painter = painterResource(Res.drawable.ic_dp_placeholder),
-                                    contentDescription = "DP place holder",
-                                )
-                                Text(
-                                    text = stringResource(Res.string.cmp_navigation_mifos),
-                                    color = Color.White,
-                                    style = MaterialTheme.typography.titleMedium,
-                                )
-                            }
-                        }
+//                        Column(modifier = Modifier.padding(32.dp)) {
+//                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+//                                Image(
+//                                    modifier = Modifier
+//                                        .size(64.dp)
+//                                        .clip(CircleShape),
+//                                    painter = painterResource(Res.drawable.ic_dp_placeholder),
+//                                    contentDescription = "DP place holder",
+//                                )
+//                                Text(
+//                                    text = stringResource(Res.string.cmp_navigation_mifos),
+//                                    color = Color.White,
+//                                    style = MaterialTheme.typography.titleMedium,
+//                                )
+//                            }
+//                        }
                     }
                     Spacer(modifier = Modifier.height(DesignToken.padding.small))
                     navigationDrawerTabs.forEachIndexed { index, item ->

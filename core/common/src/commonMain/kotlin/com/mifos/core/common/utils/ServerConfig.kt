@@ -28,7 +28,7 @@ data class ServerConfig(
     companion object {
         val DEFAULT = ServerConfig(
             protocol = "https://",
-            endPoint = "dev.lendor.ng/backend",
+            endPoint = "cp.lendor.ng/backend",
             apiPath = "/fineract-provider/api/v1/",
             port = "80",
             tenant = "default",

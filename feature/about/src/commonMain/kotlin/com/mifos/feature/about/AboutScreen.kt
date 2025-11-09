@@ -12,9 +12,9 @@ package com.mifos.feature.about
 import androidclient.feature.about.generated.resources.Res
 import androidclient.feature.about.generated.resources.feature_about
 import androidclient.feature.about.generated.resources.feature_about_app
-import androidclient.feature.about.generated.resources.feature_about_ic_launcher
-import androidclient.feature.about.generated.resources.feature_about_mifos
-import androidclient.feature.about.generated.resources.feature_about_mifos_x_droid
+import androidclient.feature.about.generated.resources.lendor_ic_launcher
+import androidclient.feature.about.generated.resources.feature_about_paynect
+import androidclient.feature.about.generated.resources.feature_about_lendor_officer
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -64,7 +64,7 @@ internal fun AboutScreen(
                 Box(modifier = Modifier.fillMaxWidth()) {
                     Image(
                         modifier = Modifier.size(100.dp).align(Alignment.Center),
-                        painter = painterResource(Res.drawable.feature_about_ic_launcher),
+                        painter = painterResource(Res.drawable.lendor_ic_launcher),
                         contentDescription = "App icon",
                     )
                 }
@@ -73,7 +73,7 @@ internal fun AboutScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(16.dp),
-                    text = stringResource(Res.string.feature_about_mifos_x_droid),
+                    text = stringResource(Res.string.feature_about_lendor_officer),
                     style = aboutItemTextStyleBold,
                 )
                 Text(
@@ -86,11 +86,11 @@ internal fun AboutScreen(
                 Text(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(16.dp)
-                        .clickable {
-                            ShareUtils.openUrl("https://github.com/openMF/android-client/graphs/contributors")
-                        },
-                    text = stringResource(Res.string.feature_about_mifos),
+                        .padding(16.dp),
+//                        .clickable {
+//                            ShareUtils.openUrl("https://github.com/openMF/android-client/graphs/contributors")
+//                        },
+                    text = stringResource(Res.string.feature_about_paynect),
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center,
                 )
@@ -98,12 +98,13 @@ internal fun AboutScreen(
             items(aboutItems) { about ->
                 AboutCardItem(about = about) {
                     when (it) {
-                        AboutItems.CONTRIBUTIONS -> ShareUtils.openUrl("https://github.com/openMF/android-client/graphs/contributors")
+//                        AboutItems.CONTRIBUTIONS -> ShareUtils.openUrl("https://github.com/openMF/android-client/graphs/contributors")
                         AboutItems.APP_VERSION -> ShareUtils.openAppInfo()
-                        AboutItems.OFFICIAL_WEBSITE -> ShareUtils.openUrl("https://openmf.github.io/mobileapps.github.io/")
-                        AboutItems.TWITTER -> ShareUtils.openUrl("https://twitter.com/mifos")
-                        AboutItems.SOURCE_CODE -> ShareUtils.openUrl("https://github.com/openMF/android-client")
-                        AboutItems.LICENSE -> ShareUtils.openUrl("https://github.com/openMF/android-client/blob/master/LICENSE.md")
+//                        AboutItems.OFFICIAL_WEBSITE -> ShareUtils.openUrl("https://openmf.github.io/mobileapps.github.io/")
+                        AboutItems.CONTACT_DEVELOPER -> ShareUtils.openUrl("mailto://hchirozvah@outlook.com")
+                        AboutItems.TWITTER -> ShareUtils.openUrl("https://twitter.com/rheghnairoh")
+//                        AboutItems.SOURCE_CODE -> ShareUtils.openUrl("https://github.com/openMF/android-client")
+//                        AboutItems.LICENSE -> ShareUtils.openUrl("https://github.com/openMF/android-client/blob/master/LICENSE.md")
                     }
                 }
             }

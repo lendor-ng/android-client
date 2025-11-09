@@ -9,7 +9,6 @@
  */
 package cmp.navigation.components
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -19,7 +18,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.material3.BottomAppBar
 import androidx.compose.material3.BottomAppBarDefaults
 import androidx.compose.material3.MaterialTheme
@@ -42,11 +40,9 @@ import com.mifos.core.designsystem.theme.AppColors
 import com.mifos.core.designsystem.theme.DesignToken
 import com.mifos.core.designsystem.theme.MifosTypography
 import core.designsystem.generated.resources.Res
-import core.designsystem.generated.resources.core_designsystem_app_title
-import org.jetbrains.compose.resources.painterResource
+import core.designsystem.generated.resources.core_designsystem_app_title_paynect
 import org.jetbrains.compose.resources.stringResource
 import org.mifos.navigation.generated.resources.powered_by
-import org.mifos.navigation.generated.resources.topbarlogo
 
 @Composable
 fun MifosBottomBar(
@@ -115,18 +111,18 @@ fun MifosBottomBar(
                         color = MaterialTheme.colorScheme.primary,
                     )
 
-                    Image(
-                        painter = painterResource(org.mifos.navigation.generated.resources.Res.drawable.topbarlogo),
-                        contentDescription = null,
-                        colorFilter = ColorFilter.tint(
-                            MaterialTheme.colorScheme.primary,
-                            blendMode = BlendMode.SrcIn,
-                        ),
-                        modifier = Modifier.size(DesignToken.sizes.iconMiny),
-                    )
+//                    Image(
+//                        painter = painterResource(org.mifos.navigation.generated.resources.Res.drawable.topbarlogo),
+//                        contentDescription = null,
+//                        colorFilter = ColorFilter.tint(
+//                            MaterialTheme.colorScheme.primary,
+//                            blendMode = BlendMode.SrcIn,
+//                        ),
+//                        modifier = Modifier.size(DesignToken.sizes.iconMiny),
+//                    )
 
                     Text(
-                        text = " " + stringResource(Res.string.core_designsystem_app_title),
+                        text = stringResource(Res.string.core_designsystem_app_title_paynect),
                         style = MifosTypography.tag,
                         color = MaterialTheme.colorScheme.primary,
                     )

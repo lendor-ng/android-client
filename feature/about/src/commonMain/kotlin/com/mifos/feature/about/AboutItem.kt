@@ -22,10 +22,11 @@ data class AboutItem(
 )
 
 enum class AboutItems {
-    CONTRIBUTIONS,
+//    CONTRIBUTIONS,
     APP_VERSION,
-    OFFICIAL_WEBSITE,
+//    OFFICIAL_WEBSITE,
+    CONTACT_DEVELOPER,
     TWITTER,
-    SOURCE_CODE,
-    LICENSE,
+//    SOURCE_CODE,
+//    LICENSE,
 }

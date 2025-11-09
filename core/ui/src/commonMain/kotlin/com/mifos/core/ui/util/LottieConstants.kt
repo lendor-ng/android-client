@@ -10,5 +10,5 @@
 package com.mifos.core.ui.util
 
 object LottieConstants {
-    const val LOADING_ANIMATION = "files/loading_animation.json"
+    const val LOADING_ANIMATION = "files/loader.json"
 }

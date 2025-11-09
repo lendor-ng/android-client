@@ -13,6 +13,7 @@ import androidclient.feature.about.generated.resources.Res
 import androidclient.feature.about.generated.resources.feature_about_app_version
 import androidclient.feature.about.generated.resources.feature_about_ic_source_code
 import androidclient.feature.about.generated.resources.feature_about_ic_website
+import androidclient.feature.about.generated.resources.feature_contact_developer
 import androidclient.feature.about.generated.resources.feature_about_icon_twitter
 import androidclient.feature.about.generated.resources.feature_about_license
 import androidclient.feature.about.generated.resources.feature_about_license_sub
@@ -26,25 +27,30 @@ val aboutItems = listOf(
         title = Res.string.feature_about_app_version,
         id = AboutItems.APP_VERSION,
     ),
+//    AboutItem(
+//        icon = Res.drawable.feature_about_ic_website,
+//        title = Res.string.feature_about_website,
+//        id = AboutItems.OFFICIAL_WEBSITE,
+//    ),
     AboutItem(
         icon = Res.drawable.feature_about_ic_website,
-        title = Res.string.feature_about_website,
-        id = AboutItems.OFFICIAL_WEBSITE,
+        title = Res.string.feature_contact_developer,
+        id = AboutItems.CONTACT_DEVELOPER,
     ),
     AboutItem(
         icon = Res.drawable.feature_about_icon_twitter,
         title = Res.string.feature_about_support_twitter,
         id = AboutItems.TWITTER,
     ),
-    AboutItem(
-        icon = Res.drawable.feature_about_ic_source_code,
-        title = Res.string.feature_about_support_github,
-        id = AboutItems.SOURCE_CODE,
-    ),
-    AboutItem(
-        icon = null,
-        title = Res.string.feature_about_license,
-        subtitle = Res.string.feature_about_license_sub,
-        id = AboutItems.LICENSE,
-    ),
+//    AboutItem(
+//        icon = Res.drawable.feature_about_ic_source_code,
+//        title = Res.string.feature_about_support_github,
+//        id = AboutItems.SOURCE_CODE,
+//    ),
+//    AboutItem(
+//        icon = null,
+//        title = Res.string.feature_about_license,
+//        subtitle = Res.string.feature_about_license_sub,
+//        id = AboutItems.LICENSE,
+//    ),
 )

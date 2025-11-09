@@ -11,10 +11,9 @@ package com.mifos.feature.auth.login
 
 import androidclient.feature.auth.generated.resources.Res
 import androidclient.feature.auth.generated.resources.feature_auth_enter_credentials
-import androidclient.feature.auth.generated.resources.feature_auth_mifos_logo
+import androidclient.feature.auth.generated.resources.lendor_logo
 import androidclient.feature.auth.generated.resources.feature_auth_password
 import androidclient.feature.auth.generated.resources.feature_auth_username
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
@@ -23,13 +22,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.FilledTonalButton
-import androidx.compose.material3.Icon
+ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -137,7 +133,7 @@ internal fun LoginScreen(
             .padding(16.dp),
         containerColor = White,
         snackbarHost = { SnackbarHost(snackbarHostState) },
-        bottomBar = {
+/*        bottomBar = {
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -163,7 +159,7 @@ internal fun LoginScreen(
                     )
                 }
             }
-        },
+        },*/
     ) {
         Column(
             modifier = Modifier
@@ -175,7 +171,7 @@ internal fun LoginScreen(
         ) {
             Spacer(modifier = Modifier.height(80.dp))
 
-            MifosAndroidClientIcon(imageVector = painterResource(Res.drawable.feature_auth_mifos_logo))
+            MifosAndroidClientIcon(imageVector = painterResource(Res.drawable.lendor_logo))
 
             Text(
                 modifier = Modifier
